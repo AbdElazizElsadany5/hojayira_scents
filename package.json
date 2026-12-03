@@ -1,0 +1,23 @@
+{
+  "name": "hojayira-scents-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root package for Hojayira Scents Full-Stack (Vercel + Local Dev)",
+  "scripts": {
+    "start": "node run-dev.js",
+    "dev": "node run-dev.js",
+    "backend": "node backend/server.js",
+    "frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "vercel-build": "npm --prefix frontend install && npm --prefix frontend run build"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
